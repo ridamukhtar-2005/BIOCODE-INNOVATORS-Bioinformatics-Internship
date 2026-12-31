@@ -1,0 +1,310 @@
+LOCUS       NM_001146274            4025 bp    mRNA    linear   PRI 27-APR-2025
+DEFINITION  Homo sapiens transcription factor 7 like 2 (TCF7L2), transcript
+            variant 1, mRNA.
+ACCESSION   NM_001146274
+VERSION     NM_001146274.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4025)
+  AUTHORS   Zeini,M., Laurenti,M.C., Egan,A.M., Muthusamy,K., Ramar,A.,
+            Vella,E., Bailey,K.R., Cobelli,C., Dalla Man,C. and Vella,A.
+  TITLE     The Longitudinal Effect of Diabetes-Associated Variation in TCF7L2
+            on Islet Function in Humans
+  JOURNAL   Diabetes 73 (9), 1440-1446 (2024)
+   PUBMED   38869455
+  REMARK    GeneRIF: The Longitudinal Effect of Diabetes-Associated Variation
+            in TCF7L2 on Islet Function in Humans.
+REFERENCE   2  (bases 1 to 4025)
+  AUTHORS   Ma,Y., Du,S., Wang,S., Liu,X., Cong,L., Shen,W. and Ye,K.
+  TITLE     Circ_0004674 regulation of glycolysis and proliferation mechanism
+            of osteosarcoma through miR-140-3p/TCF4 pathway
+  JOURNAL   J Biochem Mol Toxicol 38 (9), e23846 (2024)
+   PUBMED   39243204
+  REMARK    GeneRIF: Circ_0004674 regulation of glycolysis and proliferation
+            mechanism of osteosarcoma through miR-140-3p/TCF4 pathway.
+REFERENCE   3  (bases 1 to 4025)
+  AUTHORS   Tang,L., Xu,S., Wei,R., Fan,G., Zhou,J., Wei,X. and Xu,X.
+  TITLE     Transcription factor 7 like 2 promotes metastasis in hepatocellular
+            carcinoma via NEDD9-mediated activation of AKT/mTOR signaling
+            pathway
+  JOURNAL   Mol Med 30 (1), 108 (2024)
+   PUBMED   39060928
+  REMARK    GeneRIF: Transcription factor 7 like 2 promotes metastasis in
+            hepatocellular carcinoma via NEDD9-mediated activation of AKT/mTOR
+            signaling pathway.
+REFERENCE   4  (bases 1 to 4025)
+  AUTHORS   Cruciat,G., Florian,A.R., Chaikh-Sulaiman,M.S., Staicu,A.,
+            Caracostea,G.V., Procopciuc,L.M., Stamatian,F. and Muresan,D.
+  TITLE     TCF7L2 Polymorphism rs7903146 (C/T) and Gestational Diabetes
+            Influence on Obstetric Outcome: A Romanian Case-Control Study
+  JOURNAL   Int J Mol Sci 25 (7), 4039 (2024)
+   PUBMED   38612849
+  REMARK    GeneRIF: TCF7L2 Polymorphism rs7903146 (C/T) and Gestational
+            Diabetes Influence on Obstetric Outcome: A Romanian Case-Control
+            Study.
+REFERENCE   5  (bases 1 to 4025)
+  AUTHORS   Vacik,T. and Lemke,G.
+  TITLE     Dominant-negative isoforms of Tcf/Lef proteins in development and
+            disease
+  JOURNAL   Cell Cycle 10 (24), 4199-4200 (2011)
+   PUBMED   22157225
+REFERENCE   6  (bases 1 to 4025)
+  AUTHORS   Vacik,T., Stubbs,J.L. and Lemke,G.
+  TITLE     A novel mechanism for the transcriptional regulation of Wnt
+            signaling in development
+  JOURNAL   Genes Dev 25 (17), 1783-1795 (2011)
+   PUBMED   21856776
+REFERENCE   7  (bases 1 to 4025)
+  AUTHORS   He,T.C., Sparks,A.B., Rago,C., Hermeking,H., Zawel,L., da
+            Costa,L.T., Morin,P.J., Vogelstein,B. and Kinzler,K.W.
+  TITLE     Identification of c-MYC as a target of the APC pathway
+  JOURNAL   Science 281 (5382), 1509-1512 (1998)
+   PUBMED   9727977
+REFERENCE   8  (bases 1 to 4025)
+  AUTHORS   Morin,P.J., Sparks,A.B., Korinek,V., Barker,N., Clevers,H.,
+            Vogelstein,B. and Kinzler,K.W.
+  TITLE     Activation of beta-catenin-Tcf signaling in colon cancer by
+            mutations in beta-catenin or APC
+  JOURNAL   Science 275 (5307), 1787-1790 (1997)
+   PUBMED   9065402
+REFERENCE   9  (bases 1 to 4025)
+  AUTHORS   Korinek,V., Barker,N., Morin,P.J., van Wichen,D., de Weger,R.,
+            Kinzler,K.W., Vogelstein,B. and Clevers,H.
+  TITLE     Constitutive transcriptional activation by a beta-catenin-Tcf
+            complex in APC-/- colon carcinoma
+  JOURNAL   Science 275 (5307), 1784-1787 (1997)
+   PUBMED   9065401
+REFERENCE   10 (bases 1 to 4025)
+  AUTHORS   Castrop,J., van Norren,K. and Clevers,H.
+  TITLE     A gene family of HMG-box transcription factors with homology to
+            TCF-1
+  JOURNAL   Nucleic Acids Res 20 (3), 611 (1992)
+   PUBMED   1741298
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL158212.15, AL445486.10 and
+            AL451084.19.
+            
+            On Nov 23, 2018 this sequence version replaced NM_001146274.1.
+            
+            Summary: This gene encodes a high mobility group (HMG)
+            box-containing transcription factor that plays a key role in the
+            Wnt signaling pathway. The protein has been implicated in blood
+            glucose homeostasis. Genetic variants of this gene are associated
+            with increased risk of type 2 diabetes. Several transcript variants
+            encoding multiple different isoforms have been found for this
+            gene.[provided by RefSeq, Oct 2010].
+            
+            Transcript Variant: This variant (1) encodes the longest isoform.
+            
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BX648364.1, SRR12921934.4524249.1
+                                           [ECO:0000332]
+            ##Evidence-Data-END##
+            COMPLETENESS: full length.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-699               AL158212.15        141285-141983
+            700-766             AL158212.15        142245-142311
+            767-891             AL158212.15        142521-142645
+            892-960             AL158212.15        155594-155662
+            961-1062            AL445486.10        66599-66700
+            1063-1195           AL451084.19        16539-16671
+            1196-1298           AL451084.19        19278-19380
+            1299-1385           AL451084.19        21366-21452
+            1386-1511           AL451084.19        26353-26478
+            1512-1671           AL451084.19        27080-27239
+            1672-1779           AL451084.19        27688-27795
+            1780-1828           AL451084.19        33376-33424
+            1829-1901           AL451084.19        35974-36046
+            1902-4025           AL451084.19        40910-43033
+FEATURES             Location/Qualifiers
+     source          1..4025
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="10"
+                     /map="10q25.2-q25.3"
+     gene            1..4025
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /note="transcription factor 7 like 2"
+                     /db_xref="GeneID:6934"
+                     /db_xref="HGNC:HGNC:11641"
+                     /db_xref="MIM:602228"
+     exon            1..699
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    103..105
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /note="upstream in-frame stop codon"
+     CDS             511..2319
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /note="isoform 1 is encoded by transcript variant 1;
+                     transcription factor 7-like 2 (T-cell specific, HMG-box);
+                     hTCF-4; T-cell factor 4; HMG box transcription factor 4;
+                     T-cell-specific transcription factor 4"
+                     /codon_start=1
+                     /product="transcription factor 7-like 2 isoform 1"
+                     /protein_id="NP_001139746.1"
+                     /db_xref="CCDS:CCDS53577.1"
+                     /db_xref="GeneID:6934"
+                     /db_xref="HGNC:HGNC:11641"
+                     /db_xref="MIM:602228"
+                     /translation="MPQLNGGGGDDLGANDELISFKDEGEQEEKSSENSSAERDLADV
+                     KSSLVNESETNQNSSSDSEAERRPPPRSESFRDKSRESLEEAAKRQDGGLFKGPPYPG
+                     YPFIMIPDLTSPYLPNGSLSPTARTLHFQSGSTHYSAYKTIEHQIAVQYLQMKWPLLD
+                     VQAGSLQSRQALKDARSPSPAHIVSNKVPVVQHPHHVHPLTPLITYSNEHFTPGNPPP
+                     HLPADVDPKTGIPRPPHPPDISPYYPLSPGTVGQIPHPLGWLVPQQGQPVYPITTGGF
+                     RHPYPTALTVNASMSRFPPHMVPPHHTLHTTGIPHPAIVTPTVKQESSQSDVGSLHSS
+                     KHQDSKKEEEKKKPHIKKPLNAFMLYMKEMRAKVVAECTLKESAAINQILGRRWHALS
+                     REEQAKYYELARKERQLHMQLYPGWSARDNYGKKKKRKRDKQPGETNDANTPKKCRAL
+                     FGLDRQTLWCKPCRRKKKCVRYIQGEGSCLSPPSSDGSLLDSPPPSPNLLGSPPRDAK
+                     SQTEQTQPLSLSLKPDPLAHLSMMPPPPALLLAEATHKASALCPNGALDLPPAALQPA
+                     APSSSIAQPSTSSLHSHSSLAGTQPQPLSLVTKSLE"
+     exon            700..766
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            767..891
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            892..960
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            961..1062
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1063..1195
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1196..1298
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1299..1385
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1386..1511
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1512..1671
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1672..1779
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1780..1828
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1829..1901
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1902..4025
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      3996..4001
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /note="hexamer: AATAAA"
+     polyA_site      4025
+                     /gene="TCF7L2"
+                     /gene_synonym="TCF-4; TCF4"
+                     /note="major polyA site"
+ORIGIN      
+        1 gtcaataatc tccgctccca gactactccg ttcctccgga tttcgatccc cctttttcta
+       61 tctgtcaatc agcgccgcct ttgaactgaa aagctctcag tctaacttca actcactcaa
+      121 atccgagcgg cacgagcacc tcctgtatct tcggcttccc cccccctttg ctctttatat
+      181 ctgacttctt gttgttgttg gtgttttttt tttttttacc cccctttttt atttattatt
+      241 tttttgcaca ttgatcggat ccttgggaac gagagaaaaa agaaacccaa actcacgcgt
+      301 gcagaagatc tcccccccct tcccctcccc tcctccctct tttcccctcc ccaggagaaa
+      361 aagaccccca agcagaaaaa agttcacctt ggactcgtct ttttcttgca atattttttg
+      421 ggggggcaaa actttttggg ggtgattttt tttggctttt cttcctcctt catttttctt
+      481 ccaaaattgc tgctggtggg tgaaaaaaaa atgccgcagc tgaacggcgg tggaggggat
+      541 gacctaggcg ccaacgacga actgatttcc ttcaaagacg agggcgaaca ggaggagaag
+      601 agctccgaaa actcctcggc agagagggat ttagctgatg tcaaatcgtc tctagtcaat
+      661 gaatcagaaa cgaatcaaaa cagctcctcc gattccgagg cggaaagacg gcctccgcct
+      721 cgctccgaaa gtttccgaga caaatcccgg gaaagtttgg aagaagcggc caagaggcaa
+      781 gatggagggc tctttaaggg gccaccgtat cccggctacc ccttcatcat gatccccgac
+      841 ctgacgagcc cctacctccc caacggatcg ctctcgccca ccgcccgaac cctccatttt
+      901 cagtccggca gcacacatta ctctgcgtac aaaacgattg aacaccagat tgcagttcag
+      961 tatctccaga tgaaatggcc actgcttgat gtccaggcag ggagcctcca gagtagacaa
+     1021 gccctcaagg atgcccggtc cccatcaccg gcacacattg tctctaacaa agtgccagtg
+     1081 gtgcagcacc ctcaccatgt ccaccccctc acgcctctta tcacgtacag caatgaacac
+     1141 ttcacgccgg gaaacccacc tccacactta ccagccgacg tagaccccaa aacaggaatc
+     1201 ccacggcctc cgcaccctcc agatatatcc ccgtattacc cactatcgcc tggcaccgta
+     1261 ggacaaatcc cccatccgct aggatggtta gtaccacagc aaggtcaacc agtgtaccca
+     1321 atcacgacag gaggattcag acacccctac cccacagctc tgaccgtcaa tgcttccatg
+     1381 tccaggttcc ctccccatat ggtcccacca catcatacgc tacacacgac gggcattccg
+     1441 catccggcca tagtcacacc aacagtcaaa caggaatcgt cccagagtga tgtcggctca
+     1501 ctccatagtt caaagcatca ggactccaaa aaggaagaag aaaagaagaa gccccacata
+     1561 aagaaacctc ttaatgcatt catgttgtat atgaaggaaa tgagagcaaa ggtcgtagct
+     1621 gagtgcacgt tgaaagaaag cgcggccatc aaccagatcc ttgggcggag gtggcatgca
+     1681 ctgtccagag aagagcaagc gaaatactac gagctggccc ggaaggagcg acagcttcat
+     1741 atgcaactgt accccggctg gtccgcgcgg gataactatg gaaagaagaa gaagaggaaa
+     1801 agggacaagc agccgggaga gaccaatgat gcaaatactc caaagaagtg tcgggcactg
+     1861 ttcgggcttg accgacagac tttatggtgc aaaccgtgca ggagaaaaaa aaagtgcgtt
+     1921 cgctacatac aaggtgaagg cagctgcctc agcccaccct cttcagatgg aagcttacta
+     1981 gattcgcctc ccccctcccc gaacctgcta ggctcccctc cccgagacgc caagtcacag
+     2041 actgagcaga cccagcctct gtcgctgtcc ctgaagcccg accccctggc ccacctgtcc
+     2101 atgatgcctc cgccacccgc cctcctgctc gctgaggcca cccacaaggc ctccgccctc
+     2161 tgtcccaacg gggccctgga cctgccccca gccgctttgc agcctgccgc cccctcctca
+     2221 tcaattgcac agccgtcgac ttcttcctta cattcccaca gctccctggc cgggacccag
+     2281 ccccagccgc tgtcgctcgt caccaagtct ttagaatagc tttagcgtcg tgaaccccgc
+     2341 tgctttgttt atggttttgt ttcacttttc ttaatttgcc ccccaccccc accttgaaag
+     2401 gttttgtttt gtactctctt aattttgtgc catgtggcta cattagttga tgtttatcga
+     2461 gttcattggt caatatttga cccattctta tttcaatttc tccttttaaa tatgtagatg
+     2521 agagaagaac ctcatgattc taccaaaatt tttatcaaca gctgtttaaa gtctttgtag
+     2581 cgtttaaaaa atatatatat atacataact gttatgtagt tcggatagct tagttttaaa
+     2641 agactgatta aaaaacaaaa agaaaaaaaa agcaattttg aagcagccct ccagaaggag
+     2701 ttggttctgt attatttgta ttaaatacga gcttgcgaac caatcatttt acatctggtt
+     2761 tttaaaccgt aagggcacca tgaatgcagt gccgttactt tttttttttt tttctgtgtg
+     2821 aaacaactct tattgtgatg ttacttgtta ttgtttaaat gtacagaaac aaagggtaaa
+     2881 aatgtgttaa tataccttgt tccatggtgt tgttcttttg gggggagggg acgctactca
+     2941 acacttaata gaatcacaac gctgttgggc cagtagtatt tattgcttta gagattgctt
+     3001 gtcgtacctg tatgtcgtcc ctttttaaat atgttttcct ttttcttgaa actgtataaa
+     3061 gtttttttcc cccttagcat aagcatctta tatataacaa ctcatttgta caaggttttt
+     3121 aagtttatat ataaaatgtg tatatatatt tttgtttccc ctttttgact tttttttttc
+     3181 tgtatgaaac ccagatgtca ccaaatggac attaatagtt gcattaagga tcagtagcat
+     3241 taacaaaagt tgctttaaaa gccattatgt aaaacaagac ttgaaaatga gtgagggaat
+     3301 tttagcgaca ctgtctgagc agcagtggga accatcttcg tttccccttt gaactcccag
+     3361 tgggatgccc taccctgcgc ccttaggacc cggactgacc gtgtacaaaa ctttacgtgc
+     3421 caaaattctc agtgaattta gctttctccc tctttttgat gctgtaattt ttgttcatca
+     3481 tgttttgctg tgatgttaca taggtagatt tgtatgtagt tttaatgtca cctataacaa
+     3541 aatgtgtttg gtagcagatt gtccagaaag cattttaaat gaagaggtat aaacccttaa
+     3601 gggccaaaat tctgtatatt agattactct taaacgaaaa accagctgcc gcttttatgt
+     3661 acacatatta catacgagta ggcagcagac tttaaaaata aaaaaaacct aggcatgttg
+     3721 atgttgcaaa atgctgtata aagctgaaac ctgttcattc agtgccattg tagttgacat
+     3781 gaagcgattg taaaactgtc tccgattttt ctctggttta ttaaaatgct aactataaca
+     3841 ttttttgtga atactttgaa tgtttcctaa cagttgtgat gttactgttc cgttttatgc
+     3901 tcttattcca agttcatttt taatggtttg gaagccattt ttgtaatgaa taaatgttca
+     3961 tgctgtacag tatctgtagc atgccgttct ggattaataa aagcaactta gtatgtgcag
+     4021 ataaa
+//
+
